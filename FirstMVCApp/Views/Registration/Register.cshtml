@@ -1,0 +1,51 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Student Registration";
+}
+
+<h2>Student Registration</h2>
+
+<form action="" method="post">
+
+    @Html.ValidationSummary()
+
+    <div>
+        <label for="StudentId">Student ID</label>
+        <input type="text" name="StudentId" id="StudentId" />
+        @Html.ValidationMessage("StudentId")
+
+        <label for="Name">Full Name</label>
+        <input type="text" name="Name" id="Name" />
+        @Html.ValidationMessage("Name")
+    </div>
+
+    <div>
+        <label for="Email">Email Address</label>
+        <input type="email" name="Email" id="Email" />
+        @Html.ValidationMessage("Email")
+    </div>
+
+    <div>
+        <label for="Age">Age</label>
+        <input type="number" name="age" id="age" />
+        @Html.ValidationMessage("Age")
+    </div>
+
+    <div>
+        <label for="GPA">GPA</label>
+        <input type="number" name="GPA" id="GPA" step="0.01" />
+        @Html.ValidationMessage("GPA")
+    </div>
+
+    <div>
+        <label for="DateOfBirth">Date of Birth</label>
+        <input type="date" name="DateOfBirth" id="DateOfBirth" />
+        @Html.ValidationMessage("DateOfBirth")
+    </div>
+
+    <div>
+        <button type="submit">Register</button>
+    </div>
+</form>
